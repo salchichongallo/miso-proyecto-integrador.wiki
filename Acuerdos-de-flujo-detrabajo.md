@@ -1,4 +1,4 @@
-### Ramas
+## Ramas
 |Nombre rama | Propósito |
 |------------|-----------|
 | main |Almacenar la versión funcional más reciente del código del proyecto y versionar los cambios realizados al código. |
@@ -7,11 +7,11 @@
 | develop | Rama de integración de las features/funcionalidades desarrolladas, esta rama se integra a la main luego de completar las features. |
 | feature | Ramas temporales para desarrollar nuevas características (Historias de usuario), representa una funcionalidad aisladas, se crean a partir de las ramas de desarrollo. |
 
-### Flujo
+## Flujo
 ![image](https://github.com/user-attachments/assets/3ee25a0d-c89b-4c94-b068-4f557a1cc615)
 
 
-### Acuerdos
+## Acuerdos
 | Acción | Quién | Cuando | Dónde | 
 |------------|-----------|---------|-------|
 | Actualizar rama principal con los últimos cambios |Almacenar la versión funcional más reciente del código del proyecto y versionar los cambios realizados al código previamente en las ramas features y mezclados a la rama desarrollo. | Al finalizar el desarrollo de una funcionalidad en la rama feature y luego de mezclarlas en la rama desarrollo.| Rama main local.|
