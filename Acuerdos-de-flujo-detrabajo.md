@@ -8,8 +8,7 @@
 | feature | Ramas temporales para desarrollar nuevas características (Historias de usuario), representa una funcionalidad aisladas, se crean a partir de las ramas de desarrollo. |
 
 # Flujo
-![image](https://github.com/user-attachments/assets/3ee25a0d-c89b-4c94-b068-4f557a1cc615)
-
+<img width="887" height="761" alt="image" src="https://github.com/user-attachments/assets/60247365-e08d-4924-8112-52823a58924a" />
 
 # Acuerdos
 | Acción | Quién | Cuando | Dónde | 
