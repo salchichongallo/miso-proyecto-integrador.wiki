@@ -7,8 +7,7 @@
 |Desarrollador Frontend y Cloud| Leiner Jose Barrios Medina | lj.barrios@uniandes.edu.co |
 
 # Ambientes
-- Develop: [AmbienteDesarrollo](https://d2v85mug2s8rve.cloudfront.net/)
-- Producción: [AmbienteProducción](https://d2nk7eucuhmjjt.cloudfront.net/)
+- Producción: [AmbientePRD](https://d2v85mug2s8rve.cloudfront.net/)
 
 # Acuerdos
 [Acuerdos de flujo de trabajo](https://github.com/salchichongallo/miso-proyecto-integrador/wiki/Acuerdos-de-flujo-detrabajo)
